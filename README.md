@@ -70,3 +70,4 @@ Dans Environments → recette → Approvals and checks, ajouter une approbation 
 Le bonus Docker est désactivé par défaut. Créer la connexion Docker Registry dockerhub-connexion avec un jeton Docker Hub puis renseigner dockerHubUser au lancement sur main. Le stage Image publie les tags BuildId et latest. Le Dockerfile sépare le JDK de construction du JRE final.
 
 Le workflow .github/workflows/ci.yml propose le même build sur GitHub Actions. Créer d’abord le dépôt vide correspondant à origin et utiliser git push -u origin main pour l’activer.
+
